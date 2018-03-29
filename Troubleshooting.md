@@ -21,8 +21,8 @@ java.property.TIBCO_SECURITY_VENDOR=j2se
 ```
 - Use Accept-Encoding="" to parse gzip response correctly
 ### Failing request
-IF the HTTPS request has query parameters, this can be due to not separating out the RequestURI and QueryString
-<br>e.g. **INCORRECT**
+IF the HTTPS request has query parameters, this can be due to not separating out the RequestURI and QueryString e.g.<br>
+**INCORRECT**
 ```
 RequestURI=/v3/mail/send?v=1.0&user=default
 ```
