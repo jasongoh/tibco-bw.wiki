@@ -43,3 +43,16 @@ org.apache.commons.httpclient.HttpMethodDirector.executeWithRetry(HttpMethodDire
 ...
 ```
 Check that proxy details have not expired e.g. password
+## Designer logs
+```
+C:\Users\<user>\.TIBCO\logs
+```
+## ADB
+### Empty ADB_SUBJECT
+- If the publishing table has an empty ADB_SUBJECT, try starting the adapter.
+- This is because this is a 2 stage process with the trigger on the base table inserting a row and the adapter updating with the ADB_SUBJECT and tracking id
+## Render Data
+### Newlines between records missing when rendering fixed format
+- This can happen when the offsets are not defined correctly
+- Can be additional fields that have been added (but no offsets specified 0 - 0)
+- Or the line length is not long enough e.g. if the last field ends at 111 and the line separator is Windows (carriage return/line feed) then the line length needs to be 113 (111 + 2 extra characters for the line separator)
